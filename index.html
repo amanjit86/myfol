@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amanjit Singh Bhamarh — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <h1>Amanjit Singh Bhamarh</h1>
+        <p class="tagline">Final-year CSE Student · Web Developer · Machine Learning Enthusiast</p>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero / Home -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h2>Hello — I'm Amanjit</h2>
+        <p class="lead">
+          B.Tech CSE final-year student (Dhemaji Engineering College). Passionate about
+          Web Development & Machine Learning. Based in Dibrugarh, Assam.
+        </p>
+        <p><strong>CGPA (up to 6th Sem):</strong> 6.99</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn-outline" href="assets/MY_RESUMEEE.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <!-- small card with contact -->
+        <div class="info-card">
+          <p><strong>Location:</strong> Dibrugarh, Assam</p>
+          <p><strong>Email:</strong> <a href="mailto:amanjitsingh8876@gmail.com">amanjitsingh8876@gmail.com</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/amanjit8629b9274" target="_blank" rel="noreferrer">linkedin.com/in/amanjit8629b9274</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a final-year Computer Science & Engineering student eager to build solutions using web development
+        and machine learning. I enjoy building practical projects, contributing to open-source, and learning
+        real-world system design.
+      </p>
+      <p><strong>Education</strong></p>
+      <ul class="list">
+        <li><strong>B.Tech - Computer Science & Engineering</strong>, Dhemaji Engineering College — Expected 2026</li>
+        <li><strong>Diploma - Computer Science & Engineering</strong>, Nowgong Polytechnic — 2020–2023 (CGPA: 8.2)</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <p>Python · JavaScript · HTML · CSS · PHP</p>
+        </div>
+        <div class="skill-card">
+          <h3>Machine Learning</h3>
+          <p>Supervised & Unsupervised Learning · Image Processing</p>
+        </div>
+        <div class="skill-card">
+          <h3>Data Tools</h3>
+          <p>NumPy · Pandas · Matplotlib</p>
+        </div>
+        <div class="skill-card">
+          <h3>Web Dev</h3>
+          <p>Front-end design · Responsive development</p>
+        </div>
+        <div class="skill-card">
+          <h3>Soft Skills</h3>
+          <p>Problem-solving · Teamwork · Communication · Leadership</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Cyber Security Virtual Intern — Deloitte Australia (Forage)</h4>
+          <time>June 2025 – July 2025</time>
+          <p>Completed incident handling & log analysis simulation; practiced client-support during mock breach.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>IT Infrastructure Intern — Numaligarh Refinery Ltd</h4>
+          <time>July 2025</time>
+          <p>Studied enterprise IT infrastructure, SAP ERP exposure, virtualization, and DR practices.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>Machine Learning Intern — Jorhat Engineering College</h4>
+          <time>June 2024 – July 2024</time>
+          <p>Built a face recognition model with Python & OpenCV; dataset preprocessing & feature extraction.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>Web Development Intern — PIS IT Solution Guwahati Ltd</h4>
+          <time>March 2022</time>
+          <p>Designed responsive websites using HTML, CSS, JS; ensured cross-browser support and improved UI/UX.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects (dynamic) -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div id="project-list" class="projects-grid">
+        <!-- projects loaded from projects.json -->
+      </div>
+    </section>
+
+    <!-- Extra Curricular -->
+    <section id="extra" class="section">
+      <h2>Extra-curricular</h2>
+      <ul>
+        <li>Active contributor to open-source projects.</li>
+        <li>Experimenting with AI-based video editing & content automation.</li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>If you'd like to connect — email me at <a href="mailto:amanjitsingh8876@gmail.com">amanjitsingh8876@gmail.com</a></p>
+      <p>Find me on LinkedIn: <a href="https://www.linkedin.com/in/amanjit8629b9274" target="_blank" rel="noreferrer">linkedin.com/in/amanjit8629b9274</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Amanjit Singh Bhamarh — Built with HTML, CSS & JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

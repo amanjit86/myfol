@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Face Recognition Model",
+    "description": "Built a face recognition system using Python & OpenCV. I handled dataset preprocessing, feature extraction, and model training to improve accuracy.",
+    "link": "#"
+  },
+  {
+    "title": "OrbitCLI (Ongoing)",
+    "description": "A command-line AI tool that auto-generates project folders, files, and starter code using Python + OpenAI API. Focused on rapid prototyping.",
+    "link": "#"
+  },
+  {
+    "title": "Online Examination System",
+    "description": "PHP + MySQL based exam platform with student login, question upload, test-taking interface, and instant results.",
+    "link": "#"
+  },
+  {
+    "title": "Portfolio Website",
+    "description": "This portfolio site built with HTML, CSS & JavaScript to showcase projects and experience.",
+    "link": "#"
+  },
+  {
+    "title": "Flappy Bird Game",
+    "description": "Python + Pygame clone of Flappy Bird with collision detection, scoring, and increasing difficulty.",
+    "link": "#"
+  }
+]
